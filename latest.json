@@ -1,6 +1,6 @@
 {
-    "version":  "0.17",
-    "code":  17,
-    "apk":  "HamStation-Mobile-0.17.apk",
-    "notes":  "Spots: new Radio\u0027s band and Radio\u0027s mode filters follow the radio as you change band or mode."
+    "version":  "0.18",
+    "code":  18,
+    "apk":  "HamStation-Mobile-0.18.apk",
+    "notes":  "Contest logs: contests set up in HamStation on the PC (and the one open there) come over with Sync with PC. Log them on the phone and they go back into the same contest. Needs the latest HamStation on the PC."
 }
