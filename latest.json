@@ -1,6 +1,6 @@
 {
-    "version":  "0.18",
-    "code":  18,
-    "apk":  "HamStation-Mobile-0.18.apk",
-    "notes":  "Contest logs: contests set up in HamStation on the PC (and the one open there) come over with Sync with PC. Log them on the phone and they go back into the same contest. Needs the latest HamStation on the PC."
+    "version":  "0.19",
+    "code":  19,
+    "apk":  "HamStation-Mobile-0.19.apk",
+    "notes":  "FT-891: a DIM slider for the head unit\u0027s backlight, and a Menu tab with the radio\u0027s whole FUNC menu, read from and set on the radio from the phone."
 }
