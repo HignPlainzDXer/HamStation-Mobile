@@ -1,6 +1,6 @@
 {
-    "version":  "0.19",
-    "code":  19,
-    "apk":  "HamStation-Mobile-0.19.apk",
-    "notes":  "FT-891: a DIM slider for the head unit\u0027s backlight, and a Menu tab with the radio\u0027s whole FUNC menu, read from and set on the radio from the phone."
+    "version":  "0.21",
+    "code":  21,
+    "apk":  "HamStation-Mobile-0.21.apk",
+    "notes":  "New CW tab: decodes every CW signal it hears, through the phone\u0027s mic or a USB sound card, and sends CW from the keyboard or macros. Sending is new: try it on a dummy load or low power first. Bigger download (21 MB) for the decoder."
 }
