@@ -1,6 +1,6 @@
 {
-    "version":  "0.21",
-    "code":  21,
-    "apk":  "HamStation-Mobile-0.21.apk",
-    "notes":  "New CW tab: decodes every CW signal it hears, through the phone\u0027s mic or a USB sound card, and sends CW from the keyboard or macros. Sending is new: try it on a dummy load or low power first. Bigger download (21 MB) for the decoder."
+    "version":  "0.22",
+    "code":  22,
+    "apk":  "HamStation-Mobile-0.22.apk",
+    "notes":  "CW macros: General (Run / S\u0026P) and POTA (Activator / Hunter) sets, 12 buttons each, that can log the QSO as they send. Fill in your name, QTH, state and park in Setup, CW macros. STOP is now above the macros."
 }
