@@ -1,6 +1,6 @@
 {
-    "version":  "0.22",
-    "code":  22,
-    "apk":  "HamStation-Mobile-0.22.apk",
-    "notes":  "CW macros: General (Run / S\u0026P) and POTA (Activator / Hunter) sets, 12 buttons each, that can log the QSO as they send. Fill in your name, QTH, state and park in Setup, CW macros. STOP is now above the macros."
+    "version":  "0.23",
+    "code":  23,
+    "apk":  "HamStation-Mobile-0.23.apk",
+    "notes":  "CW macros can greet the other station: {GREET} sends GM, GA or GE by the time of day, and {NAME} now skips titles and initials. The built-in General and POTA macros use both. If you\u0027ve edited your macros, tap Add greetings in Setup, CW macros."
 }
