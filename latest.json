@@ -1,6 +1,6 @@
 {
-    "version":  "0.23",
-    "code":  23,
-    "apk":  "HamStation-Mobile-0.23.apk",
-    "notes":  "CW macros can greet the other station: {GREET} sends GM, GA or GE by the time of day, and {NAME} now skips titles and initials. The built-in General and POTA macros use both. If you\u0027ve edited your macros, tap Add greetings in Setup, CW macros."
+    "version":  "0.24",
+    "code":  24,
+    "apk":  "HamStation-Mobile-0.24.apk",
+    "notes":  "Spots: a Both button shows POTA and DX cluster spots in one list. The DX cluster connects on networks that block port 23, tries a backup server when yours doesn\u0027t answer, and no longer misses spots from some servers. The phone now logs in as your callsign with -7, so it and HamStation on the PC don\u0027t knock each other off."
 }
