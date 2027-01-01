@@ -1,6 +1,6 @@
 {
-    "version":  "0.24",
-    "code":  24,
-    "apk":  "HamStation-Mobile-0.24.apk",
-    "notes":  "Spots: a Both button shows POTA and DX cluster spots in one list. The DX cluster connects on networks that block port 23, tries a backup server when yours doesn\u0027t answer, and no longer misses spots from some servers. The phone now logs in as your callsign with -7, so it and HamStation on the PC don\u0027t knock each other off."
+    "version":  "0.25",
+    "code":  25,
+    "apk":  "HamStation-Mobile-0.25.apk",
+    "notes":  "Log sync finds HamStation on your PC by itself when the PC\u0027s address changes, for example after going from cable to Wi-Fi. You can also change the PC\u0027s address in Setup, Sync with PC, without pairing again, and the messages say more about what\u0027s wrong."
 }
